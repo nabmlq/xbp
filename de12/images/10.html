@@ -113,6 +113,11 @@
             margin-top: 20px;
         }
 
+        .structure-photo-stack {
+            display: grid;
+            gap: 20px;
+        }
+
         .structure-photos figure {
             overflow: hidden;
             border: 1px solid #e3ddd1;
@@ -124,6 +129,12 @@
             display: block;
             width: 100%;
             height: auto;
+        }
+
+        .structure-photo-stack .slide-photo {
+            aspect-ratio: 2 / 1;
+            object-fit: cover;
+            object-position: center;
         }
 
         .drawing {
@@ -156,6 +167,10 @@
 
             .structure-photos {
                 grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .structure-photo-stack {
                 gap: 14px;
             }
 
@@ -220,10 +235,16 @@
                 <img src="processed-5A522AEA-C30B-4DAE-A27D-EDFCA4799993.jpeg" alt="年齢確認ツールを構成する三枚のMDF板と差し込みパーツ">
                 <figcaption>三枚の板と差し込みパーツ。組み合わせて本体を作ります。</figcaption>
             </figure>
-            <figure>
-                <img src="processed-0322790E-1E47-418D-9B22-036573568935.jpeg" alt="板の溝と差し込みパーツがかみ合う部分の接写">
-                <figcaption>差し込み構造で、接着剤を使わず三枚の板をぴったり固定します。</figcaption>
-            </figure>
+            <div class="structure-photo-stack">
+                <figure>
+                    <img src="processed-0322790E-1E47-418D-9B22-036573568935.jpeg" alt="板の溝と差し込みパーツがかみ合う部分の接写">
+                    <figcaption>差し込み構造で、接着剤を使わず三枚の板をぴったり固定します。</figcaption>
+                </figure>
+                <figure>
+                    <img class="slide-photo" src="processed-56255C95-0A8C-4B4A-8FA1-6B9CAEF5BEDE.jpeg" alt="年齢確認ツールから免許証を下にスライドさせて取り出す様子">
+                    <figcaption>確認後、免許証を下にスライドさせて取り出せる構造にしました。</figcaption>
+                </figure>
+            </div>
         </div>
 
         <figure class="drawing">
